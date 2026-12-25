@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101b2a">
+<title>HIRR Weather — Your sky, at a glance</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body><div class="app-shell">
+<aside class="sidebar"><a class="brand" href="#"><span class="brand-icon">H</span><span>HIRR<span class="brand-light">WEATHER</span></span></a>
+<div class="side-label">YOUR DASHBOARD</div><a class="side-link active" href="#overview"><span>◉</span> Overview</a><a class="side-link" href="#forecast"><span>▦</span> 7-day forecast</a>
+<div class="sidebar-bottom"><div class="mini-sun">☼</div><p>Look up.<br><strong>Stay curious.</strong></p><small>Weather, made clear.</small></div></aside>
+<main class="main" id="overview">
+<header class="topbar"><div><p class="kicker">WEATHER / LIVE CONDITIONS</p><h1>Your sky, at a glance.</h1></div><div class="top-actions"><button class="location-btn" id="locateBtn">◎ <span>My location</span></button><div class="unit-toggle"><button class="unit active" data-unit="c">°C</button><button class="unit" data-unit="f">°F</button></div></div></header>
+<section class="search-row"><form id="searchForm"><span class="search-icon">⌕</span><input id="cityInput" type="search" placeholder="Search city, e.g. Mumbai, Tokyo..." autocomplete="off"><button type="submit">Search</button></form><p class="updated" id="updatedAt">Preparing your forecast…</p></section>
+<div class="error" id="errorBox" role="alert" hidden></div>
+<section class="hero-weather"><div class="hero-left"><div class="place-line"><span class="live-dot"></span><span id="placeName">Godhra, Gujarat</span><span class="country" id="countryName">INDIA</span></div><p class="date-line" id="dateLine">Loading local time…</p><div class="temperature-line"><span class="temperature" id="temperature">--°</span><span class="condition" id="condition">Loading weather</span></div><p class="feels">Feels like <strong id="feelsLike">--°</strong> <span class="divider">·</span> <span id="highLow">H: --° / L: --°</span></p></div><div class="hero-icon" id="heroIcon">☀</div><div class="hero-foot"><span>LIVE WEATHER</span><span id="coordinates">22.78° N&nbsp; 73.61° E</span></div></section>
+<section class="metrics">
+<article class="metric"><div class="metric-top"><span>HUMIDITY</span><span>◌</span></div><strong id="humidity">--<small>%</small></strong><p>Relative humidity</p><div class="meter"><i id="humidityBar"></i></div></article>
+<article class="metric"><div class="metric-top"><span>WIND SPEED</span><span>↗</span></div><strong id="wind">--<small> km/h</small></strong><p id="windDirection">Wind conditions</p><div class="metric-bottom" id="windGust">Gusts: -- km/h</div></article>
+<article class="metric"><div class="metric-top"><span>UV INDEX</span><span>☼</span></div><strong id="uv">--</strong><p id="uvLabel">Ultraviolet level</p><div class="metric-bottom">Check protection needs</div></article>
+<article class="metric"><div class="metric-top"><span>PRECIPITATION</span><span>♧</span></div><strong id="rain">--<small> mm</small></strong><p>Current hour</p><div class="metric-bottom" id="rainChance">Rain chance: --%</div></article></section>
+<section class="forecast-section" id="forecast"><div class="section-title"><div><p class="kicker">PLAN AHEAD</p><h2>7-day forecast</h2></div><span class="section-note">Daily outlook</span></div><div class="forecast-grid" id="forecastGrid"><div class="loading-card">Loading forecast…</div></div></section>
+<section class="hourly-section"><div class="section-title"><div><p class="kicker">THE NEXT HOURS</p><h2>Hourly outlook</h2></div><span class="section-note">Next 12 hours</span></div><div class="hourly-strip" id="hourlyStrip"><div class="loading-card">Loading hourly outlook…</div></div></section>
+<footer><span>HIRR WEATHER © 2026</span><span>DATA BY OPEN-METEO · NO API KEY REQUIRED</span></footer>
+</main></div><script src="script.js"></script></body></html>
